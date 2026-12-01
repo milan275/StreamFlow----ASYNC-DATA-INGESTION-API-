@@ -1,0 +1,11 @@
+external_id,event_type,occurred_at,value,country
+evt-2001,page_view,2026-01-15T11:00:00Z,12.5,IN
+evt-2002,page_view,2026-01-15T11:01:00Z,3.0,US
+evt-2003,click,not-a-date,2.0,IN
+evt-2004,click,2026-01-15T11:03:00Z,7.25,DE
+evt-2005,page_view,2026-01-15T11:04:00Z,1.5,FR
+evt-2006,page_view,2026-01-15T11:05:00Z,not-a-number,FR
+evt-2007,page_view,2026-01-15T11:06:00Z,4.5,US
+evt-2008,page_view,2026-01-15T11:07:00Z,6.0,US
+evt-2009,click,2026-01-15T11:08:00Z,,US
+evt-2010,page_view,2026-01-15T11:09:00Z,9.0,IN

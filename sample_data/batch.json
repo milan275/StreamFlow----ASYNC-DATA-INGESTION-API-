@@ -1,0 +1,24 @@
+{
+  "records": [
+    {
+      "external_id": "evt-3001",
+      "event_type": "page_view",
+      "occurred_at": "2026-01-15T12:00:00Z",
+      "value": 12.5,
+      "attributes": {"user": "u42", "country": "IN"}
+    },
+    {
+      "external_id": "evt-3002",
+      "event_type": "click",
+      "occurred_at": "2026-01-15T12:01:00Z",
+      "value": 3.0,
+      "attributes": {"user": "u43", "country": "US"}
+    },
+    {
+      "external_id": "evt-3003",
+      "event_type": "page_view",
+      "occurred_at": "2026-01-15T12:02:00Z",
+      "attributes": {"user": "u44"}
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+external_id,event_type,occurred_at,value,country
+evt-1001,page_view,2026-01-15T10:30:00Z,12.5,IN
+evt-1002,page_view,2026-01-15T10:31:00Z,3.0,US
+evt-1003,click,2026-01-15T10:32:00Z,,IN
+evt-1004,click,2026-01-15T10:33:00Z,7.25,DE
+evt-1005,page_view,2026-01-15T10:34:00Z,1.5,FR
